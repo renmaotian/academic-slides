@@ -1,0 +1,17 @@
+{
+  "name": "academic-slides",
+  "displayName": "Academic Presentation Slides",
+  "version": "1.0.0",
+  "description": "Design concise, minimalist, visually verified academic PowerPoint decks (.pptx) with restrained 2-color institutional themes, clean figures/cartoons, and complete timed Speaker Notes.",
+  "author": {
+    "name": "Renmao (Tim) Tian",
+    "url": "https://RenmaoTian.github.io"
+  },
+  "homepage": "https://github.com/renmaotian/academic-slides",
+  "repository": "https://github.com/renmaotian/academic-slides",
+  "suggestedPrompts": [
+    "Create a 30-minute faculty seminar deck from my CV and manuscripts with complete timed Speaker Notes",
+    "Redesign my existing PowerPoint deck into a minimalist 2-color keyword presentation without overwriting the original",
+    "Turn my research paper PDF into a 15-minute conference talk with analogy diagrams and visual QA"
+  ]
+}
